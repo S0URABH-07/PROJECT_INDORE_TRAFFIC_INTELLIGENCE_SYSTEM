@@ -1,0 +1,11 @@
+ultralytics>=8.0.0      # YOLOv8/v10 for object detection
+opencv-python>=4.8.0    # Computer vision tasks
+easyocr>=1.7.0          # ANPR Number Plate recognition
+supervision>=0.14.0     # Object tracking and drawing
+deep-sort-realtime      # Vehicle tracking
+pandas                  # CSV Data management
+numpy                   # Math operations
+sqlite3-api             # Database ops
+matplotlib              # Accident Heatmaps
+mysql-connector-python  # XAMPP MySQL Database Connection
+pygame                  # Phase 4 Simulation GUI
